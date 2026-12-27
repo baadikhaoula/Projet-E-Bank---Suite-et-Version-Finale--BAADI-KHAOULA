@@ -3,10 +3,10 @@
 # PARTIE 1
 ## Service Customer
 <img src="images/service_customer.png" />
-<img width="874" height="437" alt="image" src="https://github.com/user-attachments/assets/21252c11-05a6-49e1-bccc-8a97e5728855" />
+<img src="images/service_customer1.png" />
 
 ### Swagger
-<img width="1600" height="683" alt="image" src="https://github.com/user-attachments/assets/a14a1288-8f01-4038-b053-5cc34a6c14c8" />
+<img src="images/swagger.png" />
 
 ## Service bankAccount
 <img width="871" height="732" alt="image" src="https://github.com/user-attachments/assets/e83b4e09-8899-44c6-9078-cb809c8eeae5" />
@@ -22,19 +22,18 @@
 <img width="1501" height="148" alt="image" src="https://github.com/user-attachments/assets/ba8a8f74-f862-40bd-abd5-b7c4838cc63a" />
 
 ### Le test 
-<img width="789" height="563" alt="image" src="https://github.com/user-attachments/assets/168aba84-03e1-46fa-8526-02ca5fcd1240" />
 <img width="1024" height="605" alt="image" src="https://github.com/user-attachments/assets/bacc4f52-931e-41ea-b708-54a36d4cb258" />
-<img width="1091" height="786" alt="image" src="https://github.com/user-attachments/assets/9a105499-77db-41ba-8b15-714b18e528a7" />
+<img src="images/service_customer_test.png" />
 <img width="1172" height="834" alt="image" src="https://github.com/user-attachments/assets/9a98d562-99f5-422e-9045-0e675d3eae5d" />
 
 ## Discovery Service 
-<img width="1903" height="916" alt="image" src="https://github.com/user-attachments/assets/ad879fb4-9ea0-4bae-84da-ee33680cbfb4" />
+<img src="images/Discovery_service.png" />
 
 ## Utilisation d'Open Feign 
 <img width="900" height="316" alt="image" src="https://github.com/user-attachments/assets/bc066624-2f0b-4cf0-bb01-48e6212a39f7" />
 
 ### Le test 
-<img width="1057" height="536" alt="image" src="https://github.com/user-attachments/assets/84ab68cf-5d4f-4cf9-84e1-13931ca5ffd7" />
+<img src="images/test.png" />
 
 ## La tolerance aux pannes
 <img width="982" height="332" alt="image" src="https://github.com/user-attachments/assets/33576d47-a766-4fc5-ad55-bfdb188286b9" />
