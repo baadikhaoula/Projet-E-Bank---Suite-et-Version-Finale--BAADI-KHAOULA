@@ -21,8 +21,6 @@
 ### Configuration Statique
 <img width="799" height="469" alt="image" src="https://github.com/user-attachments/assets/5998443a-6a72-4f68-b1c9-9a2a92c769d7" />
 
-### Configuration Dynamique
-<img width="1501" height="148" alt="image" src="https://github.com/user-attachments/assets/ba8a8f74-f862-40bd-abd5-b7c4838cc63a" />
 
 ### Le test 
 <img width="1024" height="605" alt="image" src="https://github.com/user-attachments/assets/bacc4f52-931e-41ea-b708-54a36d4cb258" />
