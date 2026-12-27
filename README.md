@@ -1,4 +1,7 @@
 # Projet E-Bank - Suite et Version Finale‏
+## Architecture globale du projet
+
+<img src="images/Architecture.png" />
 
 # PARTIE 1
 ## Service Customer
@@ -42,56 +45,30 @@
 ## Ebank ChatBot Service 
 ## Utilisation de groq comme LLM
 ### Le premier test LLM 
-<img width="1920" height="709" alt="image" src="https://github.com/user-attachments/assets/b4792e37-396a-465e-87f9-f03ceeee5e2c" />
-<img width="1916" height="932" alt="image" src="https://github.com/user-attachments/assets/3c60c113-ef82-4fc9-af4f-dc0d47706b69" />
+<img src="images/LLm.png" />
+<img src="images/LLm2.png" />
 
 ### Ajouter la memoire
-<img width="1859" height="787" alt="image" src="https://github.com/user-attachments/assets/5f76b28e-e48c-4445-a6cb-c0d8f8c19594" />
+<img src="images/Ajout_memoire.png" />
 
 ### La liste des clients 
-<img width="1771" height="861" alt="image" src="https://github.com/user-attachments/assets/35e5c8c1-be99-452e-8adf-3d2f8386fc4d" />
+<img src="images/listes_clients.png" />
 
-### Limiter le champs d'application du chatbot
-<img width="1165" height="296" alt="image" src="https://github.com/user-attachments/assets/b2382ad7-9e82-4367-9066-4ae211e9bc86" />
-
-#### Le test 
-<img width="1758" height="816" alt="image" src="https://github.com/user-attachments/assets/d5cc7ac2-5163-4607-a207-ae5d2fde0fe9" />
 
 #### Test avec discord
-<img width="1018" height="393" alt="image" src="https://github.com/user-attachments/assets/f89052b2-a667-4416-bc23-0d11480566d5" />
-<img width="1450" height="782" alt="image" src="https://github.com/user-attachments/assets/c01384ec-e742-4d39-8fe3-0f7789bc9c85" />
-<img width="1437" height="856" alt="image" src="https://github.com/user-attachments/assets/f04e67e8-5fce-499e-ad8c-30baa92ea276" />
-<img width="1081" height="246" alt="image" src="https://github.com/user-attachments/assets/a3c7d584-5846-44e9-8ffe-0d72e8f668ad" />
+<img src="images/discord.png" />
 
-##### Voici le compte est ajouté 
-<img width="990" height="546" alt="image" src="https://github.com/user-attachments/assets/5e530102-4aad-412b-a438-bf2364fa99ea" />
 
 #### Test avec Telegram
-<img width="1090" height="868" alt="image" src="https://github.com/user-attachments/assets/7942db4b-5dea-40e5-b986-c8726f29be08" />
-<img width="1016" height="223" alt="image" src="https://github.com/user-attachments/assets/9aac6ae2-97a2-43f2-a3e0-629120c78a9a" />
-<img width="1083" height="711" alt="image" src="https://github.com/user-attachments/assets/fac1b571-14ac-410b-8abe-ab308722e5b8" />
+<img src="images/telegram.png" />
 
-## Faire les tests avec OpenAI
-### premier test 
-<img width="1920" height="701" alt="image" src="https://github.com/user-attachments/assets/3de67c98-1e85-4b81-92a6-8fff812628cf" />
 
-### Liste des clients sous forme de tableau
-<img width="1912" height="970" alt="image" src="https://github.com/user-attachments/assets/2f787264-7c51-4715-ab86-c730662650ab" />
-
-### L'ajout un client
-<img width="1874" height="832" alt="image" src="https://github.com/user-attachments/assets/cd83de9e-0ba3-47b9-8a8f-7e10f1118b4c" />
-<img width="1248" height="863" alt="image" src="https://github.com/user-attachments/assets/85e88cd5-aab6-4d4f-a4b9-99b9ae886f44" />
-
-### Liste des comptes bancaires avec clientId 1
-<img width="1838" height="911" alt="image" src="https://github.com/user-attachments/assets/e16aeed5-a1ce-42c7-a5c1-fc921c19f878" />
 
 
 ## Front end Angular
-<img width="1897" height="867" alt="image" src="https://github.com/user-attachments/assets/315b21ea-71f6-468b-b7f7-f525a8affcea" />
-<img width="1905" height="915" alt="image" src="https://github.com/user-attachments/assets/aa507df8-a498-4c00-bab6-626d30b04379" />
+<img src="images/frontend.png" />
+<img src="images/frontend2.png" />
 
-### Filter les comptes bancaires 
-<img width="1906" height="713" alt="image" src="https://github.com/user-attachments/assets/f4fc82bd-34bc-48d7-b913-9682cbb92f75" />
 
 ## SERVICE DE CRÉDIT ET SÉCURITÉ AVEC KEYCLOAK
 ### ESPACE CLIENT
@@ -111,49 +88,16 @@
 #### Consultation des demandes de crédit du client
 <img width="1568" height="758" alt="image" src="https://github.com/user-attachments/assets/b868cc4d-cd88-484d-9a17-e62f8908059e" />
 
-#### Création d'une demande de crédit via Telegram
-##### Association du compte E-Bank au compte Telegram
-<img width="1263" height="766" alt="image" src="https://github.com/user-attachments/assets/c7c0db2a-8f8c-455f-b34b-ea08fe043869" />
-<img width="941" height="767" alt="image" src="https://github.com/user-attachments/assets/21561064-4035-40ef-9c73-778bb03cb8b4" />
-
-##### Soumission d'une demande de crédit via Telegram
-<img width="1009" height="592" alt="image" src="https://github.com/user-attachments/assets/3da1f6f3-93ae-40f2-afb5-22e9c3993a69" />
-<img width="1050" height="619" alt="image" src="https://github.com/user-attachments/assets/491d20f1-35c5-41d0-a54a-4d856da06d0c" />
-
-##### Affichage des demandes Telegram dans le frontend
-<img width="1547" height="836" alt="image" src="https://github.com/user-attachments/assets/1bdf46e2-f49e-46a0-b840-37aa7f7c9ffd" />
-
-#####  Consultation du statut des demandes via le chatbot
-<img width="1010" height="436" alt="image" src="https://github.com/user-attachments/assets/29f747de-e0a9-4240-b5cb-f1c7f957524a" />
-
-#### Consultation des notifications concernant la décision du conseiller
-<img width="1915" height="756" alt="image" src="https://github.com/user-attachments/assets/7c9dcc80-7177-4159-9007-85370e340d35" />
 
 
-### ESPACE CONSEILLER
-#### Authentification du conseiller
-<img width="1279" height="714" alt="image" src="https://github.com/user-attachments/assets/e3b2f983-2c68-4f4a-a4da-0e3f45df823e" />
 
-#### Page d'accueil du conseiller
-<img width="1901" height="824" alt="image" src="https://github.com/user-attachments/assets/064200ad-f1cc-4e70-9fde-fdd5c67198f5" />
 
-#### Tableau de bord du conseiller 
-<img width="1859" height="813" alt="image" src="https://github.com/user-attachments/assets/06417d26-d9a3-4573-a22b-d57cbdaf45fc" />
-<img width="1870" height="597" alt="image" src="https://github.com/user-attachments/assets/1582dad1-914f-4247-a8f7-dfd516906e9f" />
 
-#### Consultation des demandes de crédit de tous les clients
-<img width="1855" height="897" alt="image" src="https://github.com/user-attachments/assets/bce86b37-84ac-416d-b056-83bc15117406" />
 
-#### Acceptation d'une demande de crédit
-<img width="978" height="603" alt="image" src="https://github.com/user-attachments/assets/1e48b292-212e-4bad-bffe-de7d7a60c5ac" />
-<img width="1822" height="106" alt="image" src="https://github.com/user-attachments/assets/4992dc9f-e3d7-43c8-876a-0ab9cb3d0b8c" />
 
-#### Refus d'une demande de crédit 
-<img width="1309" height="755" alt="image" src="https://github.com/user-attachments/assets/fe740457-6966-42c4-8716-3db3f19535fa" />
 
-En cas de refus, le conseiller doit saisir le motif du refus
 
-<img width="1804" height="102" alt="image" src="https://github.com/user-attachments/assets/7d79952f-07bc-4195-a072-6ce529f9aff0" />
+
 
 ## Architecture globale du projet
 
