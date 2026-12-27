@@ -99,9 +99,7 @@
 
 
 
-## Architecture globale du projet
 
-<img width="1487" height="871" alt="image" src="https://github.com/user-attachments/assets/d897b8b1-b681-40a7-ab1b-83989ce86f97" />
 
  
 
