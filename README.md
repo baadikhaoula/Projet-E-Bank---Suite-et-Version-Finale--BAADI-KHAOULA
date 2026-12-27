@@ -1,7 +1,8 @@
-# ebank-ms-app
+# Projet E-Bank - Suite et Version Finale‏
+
 # PARTIE 1
 ## Service Customer
-<img width="1306" height="669" alt="image" src="https://github.com/user-attachments/assets/ae368745-f4d6-4e4f-988b-76fd4b957e4e" />
+<img src="images/service_customer.png" />
 <img width="874" height="437" alt="image" src="https://github.com/user-attachments/assets/21252c11-05a6-49e1-bccc-8a97e5728855" />
 
 ### Swagger
