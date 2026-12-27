@@ -51,7 +51,7 @@ public class CreditDecisionConsumer {
 
 
             throw new IllegalStateException(
-                    "Échec du traitement de l'événement Kafka",
+                    "Échec du traitement de l'événement kafka",
                     exception
             );
         }
