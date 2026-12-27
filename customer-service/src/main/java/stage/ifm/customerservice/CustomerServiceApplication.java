@@ -22,7 +22,7 @@ public class CustomerServiceApplication {
     @Bean
     CommandLineRunner commandLineRunner(CustomerService customerService) {
         return args -> {
-            List<String> names = List.of("Mohammed","Imane","Yassine");
+            List<String> names = List.of("Omar","Khouala","Ikram");
 
             names.forEach(name->{
                 customerService.saveCustomer( name,name+"@gmail.com");
